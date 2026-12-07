@@ -1,6 +1,6 @@
 # Ataques de Brute Force e Password Spraying em Ambiente Controlado (Kali Linux + Medusa + Hydra)
 
-Projeto prático desenvolvido para o desafio da **DIO** (*Digital Innovation One*), simulando ataques de força bruta e *password spraying* contra serviços vulneráveis em laboratório isolado, com validação de acessos, análise de tráfego HTTP e recomendações de defesa (*Blue Team*).
+Projeto prático, simulando ataques de força bruta e *password spraying* contra serviços vulneráveis em laboratório isolado, com validação de acessos, análise de tráfego HTTP e recomendações de defesa (*Blue Team*).
 
 > **Aviso Ético:** Todos os testes e comandos documentados neste repositório foram executados exclusivamente em ambiente de laboratório isolado (máquinas virtuais próprias em rede *Host-Only*), com fins estritamente educacionais. Nunca execute ataques contra sistemas sem autorização formal.
 
